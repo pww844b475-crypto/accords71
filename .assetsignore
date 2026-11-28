@@ -1,0 +1,11 @@
+# Fichiers du dépôt qui ne doivent pas être publiés sur le site Cloudflare
+.git
+.github
+.gitignore
+.assetsignore
+wrangler.jsonc
+README.md
+node_modules
+package.json
+package-lock.json
+.wrangler

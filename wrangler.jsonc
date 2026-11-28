@@ -1,0 +1,12 @@
+{
+  // Site de fichiers seulement (aucun code serveur) : offre gratuite de Cloudflare Workers.
+  // Le nom est propre à ce projet : il ne touche à aucun autre site du compte.
+  "name": "accords-covicar71",
+  "compatibility_date": "2025-11-01",
+  "assets": {
+    "directory": "./"
+  },
+  // Adresse en .workers.dev, sans adresses de prévisualisation (une seule porte à protéger avec Cloudflare Access).
+  "workers_dev": true,
+  "preview_urls": false
+}
